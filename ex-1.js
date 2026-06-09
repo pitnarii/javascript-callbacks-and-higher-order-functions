@@ -12,6 +12,7 @@ function forEach(array, operation) {
   for (let salary of array) {
     newSalaries.push(operation(salary));
   }
+
   return newSalaries;
 }
 
