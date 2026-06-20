@@ -23,8 +23,8 @@ function atLeastFive(array, operation) {
 
 // Using `atLeastFive` function here
 let scoreRoom1Result = atLeastFive(studentScoresRoom1,checkGradeOver70);
-let scoreRoom2Result; = atLeastFive(studentScoresRoom2,checkGradeOver70);
-let scoreRoom3Result; = atLeastFive(studentScoresRoom3,checkGradeOver70);
+let scoreRoom2Result = atLeastFive(studentScoresRoom2,checkGradeOver70);
+let scoreRoom3Result = atLeastFive(studentScoresRoom3,checkGradeOver70);
 
 console.log(scoreRoom1Result); //true
 console.log(scoreRoom2Result); //false
