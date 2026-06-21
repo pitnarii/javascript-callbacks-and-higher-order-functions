@@ -5,10 +5,12 @@ const employeeSalaries = [20005, 40000, 32000, 14500, 344000];
 
 function addSalary5000(previousSalary) {
   // Start coding here
-  for (let i =0; i < employeeSalaries.length; i++) {
-    return employeeSalaries + 5000
+  let newSalaries = []
+  for (let salary of employeeSalaries) {
+    newSalaries.push(salary + 5000)
   }
-   
+    return newSalaries;
+
 }
 
 function forEach(array, operation) {
@@ -17,8 +19,8 @@ function forEach(array, operation) {
 }
 
 // Using `forEach` function here
-let newSalaries =forEach(employeeSalaries, addSalary5000)
-console.log(newSalaries);
+let salary = forEach(employeeSalaries, addSalary5000)
+console.log(salary);
 
 
 
