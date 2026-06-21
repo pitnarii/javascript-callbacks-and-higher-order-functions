@@ -1,26 +1,26 @@
 // Exercise #1: For Each Function
+//add employee salaries to 5000
+//loop + callback function (addSalary5000)
 const employeeSalaries = [20005, 40000, 32000, 14500, 344000];
 
 function addSalary5000(previousSalary) {
   // Start coding here
-  return previousSalary + 5000;
+  for (let i =0; i < employeeSalaries.length; i++) {
+    return employeeSalaries + 5000
+  }
+   
 }
 
 function forEach(array, operation) {
   // Start coding here
-  const newSalaries = [];
-  for (let salary of array) {
-    newSalaries.push(operation(salary));
-  }
-
-  return newSalaries;
+  return operation(array)
 }
 
 // Using `forEach` function here
+let newSalaries =forEach(employeeSalaries, addSalary5000)
+console.log(newSalaries);
 
-let newEmployeeSalaries = forEach(employeeSalaries, addSalary5000);
 
-console.log(newEmployeeSalaries); // [25005, 45000, 37000, 19500, 349000]
 
 /*
 ====================================

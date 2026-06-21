@@ -5,20 +5,12 @@ const studentScoresRoom3 = [67, 80, 100, 15, 12, 40, 67, 80, 100, 67];
 
 function checkGradeOver70(score) {
   // Start coding here
-  return score > 70;
+
 }
 
 function atLeastFive(array, operation) {
   // Start coding here
-  let count = 0; //counting number of students
-  for(let score of array) {
-    if (operation(score)) {
-      count++;
-    }
 
-    }
-  
-  return count >= 5; //checking if each room has more than 5 students with score above 70
 }
 
 // Using `atLeastFive` function here
